@@ -22,7 +22,7 @@
 <!-- left: name -->
 <text x="72" y="98" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="14" fill="#7A8194"><tspan fill="#CBA6F7">//</tspan> hello world, i'm</text>
 <text x="68" y="168" font-family="Inter,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="-1.5" fill="url(#name)">Tanu Saini</text>
-<text x="72" y="210" font-family="Inter,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" fill="#E6E8EE" opacity="0.85">Developer  ·  B.Tech CSE  ·  DSA in C++</text>
+<text x="72" y="210" font-family="Inter,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16.5" fill="#E6E8EE" opacity="0.85">Full-Stack &amp; AI Developer  ·  Open Source  ·  B.Tech CSE (AI &amp; ML)</text>
 <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13">
   <rect x="72" y="236" width="98" height="28" rx="14" fill="none" stroke="#1E2230"/>
   <circle cx="90" cy="250" r="4" fill="#A6E3A1"><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></circle>
@@ -43,7 +43,7 @@
 <text x="656" y="130" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16"><tspan fill="#E6E8EE">tanu saini</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1308;0.1346;0.9538;1" dur="13s" repeatCount="indefinite"/></text>
 <text x="656" y="156" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16"><tspan fill="#94E2D5">~</tspan><tspan fill="#CBA6F7" dx="8">$</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1615;0.1654;0.9538;1" dur="13s" repeatCount="indefinite"/></text>
 <text x="694" y="156" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" fill="#E6E8EE" clip-path="url(#c1)">cat focus.txt</text>
-<text x="656" y="182" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16"><tspan fill="#89B4FA">react · node.js · mongodb · dsa in c++</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3077;0.3115;0.9538;1" dur="13s" repeatCount="indefinite"/></text>
+<text x="656" y="182" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16"><tspan fill="#89B4FA">react · next.js · rag · c++ · open source</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3077;0.3115;0.9538;1" dur="13s" repeatCount="indefinite"/></text>
 <text x="656" y="208" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16"><tspan fill="#94E2D5">~</tspan><tspan fill="#CBA6F7" dx="8">$</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3462;0.35;0.9538;1" dur="13s" repeatCount="indefinite"/></text>
 <text x="694" y="208" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16" fill="#E6E8EE" clip-path="url(#c2)">git commit -m &quot;keep building&quot;</text>
 <text x="656" y="234" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16"><tspan fill="#A6E3A1">✓ </tspan><tspan fill="#7A8194">1 file changed, ∞ insertions(+)</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5923;0.5962;0.9538;1" dur="13s" repeatCount="indefinite"/></text>

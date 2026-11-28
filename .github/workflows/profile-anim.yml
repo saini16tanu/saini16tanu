@@ -1,4 +1,4 @@
-name: Profile animations (Pac-Man + cat)
+name: Profile animations (Pac-Man)
 
 on:
   schedule:
@@ -31,12 +31,6 @@ jobs:
 
       - name: Recolor Pac-Man to match the theme
         run: node scripts/recolor-pacman.mjs
-
-      - name: Generate cat-walk.svg
-        run: node scripts/cat-walk.mjs
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
 
       - name: Push everything to output branch
         uses: crazy-max/ghaction-github-pages@v4

@@ -39,7 +39,7 @@ const cmdX = lx + 38;
 const lines = [];
 const steps = [
   { cmd: "whoami", a: 0.6, b: 1.3, out: [[{ t: "tanu saini", c: C.text }]], o: 1.7 },
-  { cmd: "cat focus.txt", a: 2.4, b: 3.6, out: [[{ t: "react · node.js · mongodb · dsa in c++", c: C.blue }]], o: 4.0 },
+  { cmd: "cat focus.txt", a: 2.4, b: 3.6, out: [[{ t: "react · next.js · rag · c++ · open source", c: C.blue }]], o: 4.0 },
   { cmd: 'git commit -m "keep building"', a: 4.8, b: 7.2, out: [[{ t: "✓ ", c: C.green }, { t: "1 file changed, ∞ insertions(+)", c: C.muted }]], o: 7.7 },
 ];
 let y = ly0;
@@ -83,7 +83,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
 <!-- left: name -->
 <text x="72" y="98" font-family="${MONO}" font-size="14" fill="${C.muted}"><tspan fill="${C.mauve}">//</tspan> hello world, i'm</text>
 <text x="68" y="168" font-family="${SANS}" font-size="64" font-weight="700" letter-spacing="-1.5" fill="url(#name)">Tanu Saini</text>
-<text x="72" y="210" font-family="${SANS}" font-size="19" fill="${C.text}" opacity="0.85">Developer  ·  B.Tech CSE  ·  DSA in C++</text>
+<text x="72" y="210" font-family="${SANS}" font-size="16.5" fill="${C.text}" opacity="0.85">Full-Stack &amp; AI Developer  ·  Open Source  ·  B.Tech CSE (AI &amp; ML)</text>
 <g font-family="${MONO}" font-size="13">
   <rect x="72" y="236" width="98" height="28" rx="14" fill="none" stroke="${C.edge}"/>
   <circle cx="90" cy="250" r="4" fill="${C.green}"><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></circle>
